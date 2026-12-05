@@ -90,6 +90,13 @@ Claude Code (Sonnet), carpeta vacía, encargo en español sin nombrar la skill, 
 - [x] No quita activaciones a `talking-video` (6 de 6), `choose-video-tool` (3 de 3), `publish-youtube` (10 de 10) ni `visual-identity` (2 de 2). Una primera versión, con «revisa el vídeo ya montado» como ejemplo, se llevaba la revisión previa a YouTube (3 de 3).
 - [x] Esta activación con otros agentes y modelos (05-12, Claude). pi 1.5.2 con GLM-5.3 Flash, carpeta vacía con espacios y «ñ»: sin scripts para 2 de 2 (ducking y revisión del render) sin dejar ficheros; con scripts usa `duck_music.py` (1 de 1). Encuentra las seis skills del repositorio. OpenCode 2.2.5 no arrancó en este equipo (modelo no disponible, sin clave); en el #41 había parado 3 de 3.
 
+### Cabeceras cortas de las seis skills
+
+Las descripciones bajan de 3.290 a 2.037 caracteres (lo que el agente carga siempre). Claude Code (Sonnet), carpeta vacía, plugin con `--plugin-dir` y el instalado desactivado, 18 encargos en español sin nombrar la skill: dos por skill (tres en `publish-youtube` y cinco en `faceless-video`, con los pasos sueltos y la revisión antes de YouTube) y dos ajenos al vídeo (05-12, Claude).
+
+- [x] Cabeceras nuevas: 36 de 36 cargan la skill esperada (dos tandas) y los dos encargos ajenos no cargan ninguna. Control con las cabeceras anteriores: 18 de 18.
+- [ ] Las mismas pruebas con pi y OpenCode.
+
 ### Scripts de voz y cortes dentro de las skills
 
 Audio sintético, carpeta con espacios y «ñ», macOS (25-11, Claude).

@@ -1,6 +1,6 @@
 ---
 name: pencil-to-hyperframes
-description: Turns frames designed in Pencil (pen.dev) into HyperFrames compositions ready to animate - stable ids from layer names, local fonts, copied images, palette colours as variables, and several frames read as states of one animation. Use it when the user has designed key frames or a storyboard in Pencil and wants them animated, or asks to bring a .pen design into a video. Also when the user writes in Spanish, e.g. "anima este diseño de Pencil", "pasa los fotogramas de Pencil a HyperFrames", "tengo el storyboard en pen.dev", "importa el .pen al vídeo".
+description: Turns frames designed in Pencil (pen.dev, .pen files) into HyperFrames compositions ready to animate. Use it when a Pencil design or storyboard should be animated or brought into a video. Spanish: «anima este diseño de Pencil», «importa el .pen al vídeo».
 ---
 
 # Pencil → HyperFrames

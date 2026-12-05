@@ -8,6 +8,10 @@ Every merged PR adds a line here. The detail of each test is in [docs/testing.en
 
 ## Unreleased
 
+### Changed
+
+- Shorter headers for the six skills: from 3,290 to 2,037 characters in every session's context, with the same activation (36 of 36 with Sonnet). Plugin 0.5.2.
+
 ### Pending
 
 0.3.0 tests still to do (checkboxes in `docs/testing.md`):

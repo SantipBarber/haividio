@@ -2,6 +2,7 @@
 
 Lo más reciente arriba. Formato: `- AAAA-MM-DD · [tema] lo aprendido. Cómo aplicarlo.`
 
+- 2026-12-05 · [skills] Las descripciones de las skills (lo que se carga en cada sesión) se pueden recortar un 38 % sin perder activación: basta con qué hace, cuándo usarla, lo que la separa de la skill vecina y dos o tres ejemplos en español. Probar la activación con `--plugin-dir` y el plugin instalado desactivado (`--settings '{"enabledPlugins":{...:false}}'`), o se cargan los dos.
 - 2026-12-05 · [pencil] `execute` con la ruta de un `.pen` que no existe no lo crea: escribe en el documento activo de la app, aunque sea de otro proyecto, y `Export` deja los ficheros junto a ese documento. Para un diseño de prueba, que la persona cree y abra el `.pen` antes, y comprobar con `get_app_state` que aparece.
 - 2026-12-05 · [verificación] El detector de planos de `check_render.py` (adaptativo, umbral 1,5) encontró 13 de 18 escenas en el vídeo de RAG v2 entero: los fundidos a negro no los ve como corte. Con `timeline.json`, usar `--timeline`. En una demo de pantalla, el aviso de letra pequeña salta miles de veces con el texto de la interfaz: ahí no sirve tal como está.
 - 2026-12-05 · [publicar] YouTube acepta por la API una miniatura PNG de 3840×2160 y 18 MB y guarda una versión `uhd`. El fichero `-cache` de youtubeuploader no dice a qué canal está autorizado: comprobarlo antes de subir, no después.

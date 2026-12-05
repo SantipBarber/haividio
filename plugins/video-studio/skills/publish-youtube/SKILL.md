@@ -1,6 +1,6 @@
 ---
 name: publish-youtube
-description: Prepares and uploads a video to YouTube - review of what is on screen, title, description with chapters, tags, thumbnail, validation against YouTube's rules and upload as private or unlisted with the youtubeuploader CLI (YouTube Data API v3). Use it when a video is finished or the user asks to publish it or share it by link. Also when the user writes in Spanish, e.g. "súbelo a YouTube", "publica el vídeo", "prepara el título y la descripción", "capítulos del vídeo", "quiero mandar el vídeo por enlace".
+description: Prepares and uploads a video to YouTube: on-screen review, title, description with chapters, tags, thumbnail, rule checks and upload as private or unlisted (youtubeuploader). Use it when a video is finished or should be published or shared by link. Spanish: «súbelo a YouTube», «publica el vídeo», «capítulos del vídeo».
 ---
 
 # Publish to YouTube

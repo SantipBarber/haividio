@@ -8,6 +8,10 @@ Cada PR fusionado añade aquí una línea. El detalle de cada prueba está en [d
 
 ## Sin publicar
 
+### Cambiado
+
+- Cabeceras de las seis skills más cortas: de 3.290 a 2.037 caracteres en el contexto de cada sesión, con la misma activación (36 de 36 con Sonnet). Plugin 0.5.2.
+
 ### Pendiente
 
 Pruebas de la 0.3.0 que faltan (casillas en `docs/testing.md`):

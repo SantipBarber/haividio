@@ -1,6 +1,6 @@
 ---
 name: talking-video
-description: Edits videos of someone talking to camera or in voice-over (talking-head, tutorials, interviews) with video-use - removing silences, mistakes, filler words and repetitions, colour correction, subtitles and animations synced with what is said. Also when the user writes in Spanish, e.g. "edita mis tomas", "quita los silencios", "quita las muletillas", "ponle subtítulos", "vídeo hablando a cámara".
+description: Edits videos of someone talking (to camera, tutorials, interviews, voice-over) with video-use: cuts silences, mistakes and filler words, colour, subtitles and animations synced with speech. Spanish: «edita mis tomas», «quita los silencios», «ponle subtítulos».
 ---
 
 # Talking video with video-use
