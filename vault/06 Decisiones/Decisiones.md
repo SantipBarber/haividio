@@ -26,7 +26,7 @@ views:
 
 ## Por tema
 - **Repositorio y proceso:** [[Repositorio público y contenido general]] · [[Nombres en inglés y contenido en español]] · [[Guías en dos idiomas]] · [[Un PR por tema con su línea de changelog]] · [[Probarlo todo con un control que falle]]
-- **Plugin y skills:** [[Skills en inglés con activación bilingüe]] · [[Scripts dentro de las skills en vez de una CLI]] · [[Parar si falta un script]] · [[Instalar el plugin desde GitHub]] · [[uv run para todos los scripts]]
+- **Plugin y skills:** [[Skills en inglés con activación bilingüe]] · [[Scripts dentro de las skills en vez de una CLI]] · [[Parar si falta un script]] · [[Instalar el plugin desde GitHub]] · [[uv run para todos los scripts]] · [[Cabeceras cortas en vez de una CLI]]
 - **Voz:** [[ElevenLabs como voz principal]] · [[Clonación instantánea de la voz]] · [[Cambiar de voz sin rehacer animaciones]] · [[Empalmar en vez de regenerar]]
 - **Imagen:** [[HyperFrames como motor de animación]] · [[Identidad moderno oscuro con Geist]] · [[Texto mínimo por formato]] · [[Portada como primer fotograma]]
 - **Verificación y contenido:** [[Libre y gratis primero en la verificación]] · [[Fuente primaria para cada afirmación]]
