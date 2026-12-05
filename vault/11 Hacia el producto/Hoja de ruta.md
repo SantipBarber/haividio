@@ -12,7 +12,7 @@ Volver a [[Mapa del proyecto]] · Brechas: [[Brechas]] · Decisiones: [[Decision
 
 > **Borrador** (2026-12-05). Propuesta a partir de [[Brechas]] y [[Backlog]]; no aprobada.
 
-## Fase 1 · Consolidar la 0.5 (≈ 1 semana)
+## Fase 1 · Consolidar la 0.5 (≈ 1 semana) — aprobada el 2026-12-05
 - Cerrar las pruebas que puede hacer un agente y las 3 humanas ([[Pruebas pendientes]]).
 - Arreglar los desfases de [[Estado de la documentación]]; confirmar la identidad D.
 - Decidir el Python mínimo y unificar `uv run` en las guías.
