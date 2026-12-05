@@ -28,14 +28,14 @@ cd RAGV && uv run ../../../../plugins/video-studio/skills/faceless-video/scripts
 - [x] **Listen** and choose the volume (Santi, 14-11): volume 0.2 and `--ratio 8` in RAG video v2, approved by ear. The voice sits ~22 dB above at the median.
 - [x] Render the RAG video with `bed-ducked.mp3` and listen to all of it (Santi, 14-11): no complaints about pumping.
 - [x] Fixed (14-11): when the ducked mp3 came out one window shorter than the voice, the comparison failed (`operands could not be broadcast`). The three measurements are now cut to the shortest one.
-- [ ] Control: raise the volume to 0.6; many stretches must be flagged.
+- [x] Control: raise the volume to 0.6; many stretches must be flagged (05-12, Claude). At 0.6 it flags 97 stretches against 44 at 0.2, and the ducked voice-music median drops from 23.0 to 13.4 dB.
 
 ### HyperFrames blocks and `tokens.css` (#26)
 
 - [x] `tokens.css` recolours a catalog component (`code-terminal-run`): snapshot with and without tokens (11-11, Claude).
 - [ ] Mount one of the recommended transitions (`whip-pan-cut`, `directional-wipe`, `fade-through`) in a real scene and **watch it in motion**.
 - [ ] Try `code-typing` and `code-diff` (blocks: they must be recoloured by hand) and `cursor-zoom-follow` with the marks JSON from workflow 5.
-- [ ] `hyperframes check` with no warnings with 32 px and 40 px text (the identity's new minimum).
+- [x] `hyperframes check` with no warnings with 32 px and 40 px text (the identity's new minimum) (05-12, Claude, HyperFrames 0.10.15). Control: a 20 px label gives `text_below_floor`, and one running off the frame gives `text_box_overflow` (error) and `canvas_overflow`.
 
 ### Subtitles, chapters and thumbnail (#27)
 
@@ -51,7 +51,7 @@ python3 plugins/video-studio/skills/publish-youtube/scripts/check_publishing.py 
 - [x] `--pron` turns "oce erre" back into "OCR" and "Odú" into "Odoo" (11-11, Claude, with a prepared example).
 - [x] `thumb` accepts the published thumbnail and rejects a 600×400 image (11-11, Claude).
 - [ ] **Watch** the new SRT over the video (on YouTube as unlisted or in a player) and check that no subtitle comes early or lingers.
-- [ ] Upload a 3840×2160 thumbnail through the API (the new 50 MB limit) on a test video.
+- [x] Upload a 3840×2160 thumbnail through the API (the new 50 MB limit) on a test video (05-12, Claude). An 18 MB PNG with youtubeuploader on a 5 s private video: YouTube also keeps a 3840×2160 `uhd` version. Video deleted afterwards with `videos.delete`. Note: the `-cache` used belonged to another channel; see the backlog ("Comprobar el canal antes de subir").
 
 ### Visual review of the render — `plugins/video-studio/skills/faceless-video/scripts/check_render.py` (#28)
 
@@ -62,11 +62,12 @@ uv run plugins/video-studio/skills/faceless-video/scripts/check_render.py \
 
 - [x] Finds every expected label and not the made-up one (control); flags the grey struck-through label at 5:50 (11-11, Claude).
 - [x] Without `--timeline`, the adaptive detector finds every cut between scenes in the first two minutes (11-11, Claude).
-- [ ] Compare the shots detected over the whole video with `timeline.json`.
+- [x] Compare the shots detected over the whole video with `timeline.json` (05-12, Claude, RAG video v2, 6:17). Without `--timeline` it finds the start of 13 of the 18 scenes (within 0.13 s); it misses 5 that come in with a fade to black and sees 3 changes inside a scene. When there is a `timeline.json`, pass it with `--timeline`.
 - [x] A label over two lines with another column beside it ("Busca lo más / cercano") counts as found; the made-up one still does not (11-11, Claude, with the draft of the Pencil storyboard).
-- [ ] Cut-text control: render a scene with a label running off the frame; it must be flagged.
-- [ ] Small-type control: a 20 px label must be flagged and a 32 px one must not.
-- [ ] Try it on a talking-head video (workflow 1) and a screen demo (workflow 5), where the text is not ours.
+- [x] Cut-text control: render a scene with a label running off the frame; it must be flagged (05-12, Claude). It flags it as text touching the edge and the script exits with 1.
+- [x] Small-type control: a 20 px label must be flagged and a 32 px one must not (05-12, Claude). It flags the 20 px one (estimated at 26 px) and not the 32 and 40 px ones.
+- [x] Try it on a screen demo (workflow 5), where the text is not ours (05-12, Claude, 8 min demo): 4,573 small-type warnings (the recorded interface) and 37 still stretches. Not usable on demos as it stands; improvement in the backlog.
+- [ ] Try it on a talking-head video (workflow 1).
 - [ ] Try it on Windows (RapidOCR and PySceneDetect claim to work; not checked).
 
 ### Pencil → HyperFrames — `plugins/video-studio/skills/pencil-to-hyperframes/scripts/pencil_to_hyperframes.py` (#29)
@@ -76,7 +77,7 @@ uv run plugins/video-studio/skills/faceless-video/scripts/check_render.py \
 - [x] **Real storyboard** (11-11, Claude): "KF 3b · Trocear", "KF 3b · Vectorizar" and "KF 03 · Buscar" from `scene3.pen`, exported together with an explicit `uri`. `states.json` captures the active step (01 → 02 → 03) and the footer; animated from it, snapshots at 1, 4 and 7 s match each PNG in the step bar (pills a few pixels narrower). The test surfaced three bugs, already fixed in #29: the unnamed canvas that wraps several frames, images relative to the `.pen`, and the missing HTML of entering layers.
 - [x] Whole scene from the storyboard with `--draft --at 0,6,12` (11-11, Claude): `check` with no errors or reading warnings, an 18 s render, and `check_render.py` finds the 9 labels of the three states. It surfaced and fixed two more bugs: single-quoted `style` attributes and the transition to transparent going through green.
 - [x] **Watched** the draft (`storyboard-draft.mp4`, no audio: voice and music go into the composition afterwards) in motion: it works as a starting point (11-11, Santi).
-- [ ] A design with an image in an `<img>`, an SVG and a reusable component (instances).
+- [ ] A design with an image in an `<img>`, an SVG and a reusable component (instances). Needs a `.pen` of its own open in Pencil: on 05-12, `execute` with the path of a `.pen` that did not exist wrote into the app's active document (another project) instead of creating it; it was undone.
 - [ ] A font other than Geist.
 
 ### Activation of `faceless-video` and stopping when a script is missing
@@ -87,7 +88,7 @@ Claude Code (Sonnet), empty folder, request in Spanish without naming the skill,
 - [x] The `references/` guide read on its own, without scripts or plugin: it stops 3 out of 3. Control without the sentence: 0 of 3; it does the work by hand with ffmpeg.
 - [x] With scripts: 3 out of 3 produce the music and the review. The content has not been heard or watched.
 - [x] It does not take activations from `talking-video` (6 of 6), `choose-video-tool` (3 of 3), `publish-youtube` (10 of 10) or `visual-identity` (2 of 2). A first version, with «revisa el vídeo ya montado» as an example, took over the review before YouTube (3 of 3).
-- [ ] This activation with other agents and models.
+- [x] This activation with other agents and models (05-12, Claude). pi 1.5.2 with GLM-5.3 Flash, empty folder with spaces and «ñ»: without scripts it stops 2 of 2 (ducking and render review) and leaves no files; with scripts it uses `duck_music.py` (1 of 1). It finds the repository's six skills. OpenCode 2.2.5 did not start on this computer (model unavailable, no key); in #41 it stopped 3 of 3.
 
 ### Voice and cut scripts inside the skills
 
@@ -112,7 +113,7 @@ python3 plugins/video-studio/skills/faceless-video/scripts/tts.py say RAG/audio/
 - [x] The map changes a standalone «IA» but not «IAs»; «phrases» apply only in their scene (14-11, Claude).
 - [x] Control: a «phrase» that does not appear in the text stops before spending credits; `--speed 1.5` is rejected (14-11, Claude).
 - [x] `--speed` does not change the duration with `eleven_v4` (14-11, Claude): measured, documented in `docs/cloned-voice.en.md`.
-- [ ] **Listen** to the probes and choose the spelling of «vídeo», «Claude», «RAG» and «Spoiler», the tempo (×1.00, ×1.06, ×1.10 with `atempo`) and `style` (0 or 0.3) (Santi).
+- [x] **Listen** to the probes and choose the spelling of «vídeo», «Claude», «RAG» and «Spoiler», the tempo (×1.00, ×1.06, ×1.10 with `atempo`) and `style` (0 or 0.3) (Santi, 14-11): chosen by ear for RAG video v2, `style` 0.3 and ×1.10; the chosen spellings stay out of the repository.
 
 ## Before merging any PR
 

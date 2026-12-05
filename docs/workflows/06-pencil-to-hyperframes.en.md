@@ -32,7 +32,7 @@ With `--tokens docs/style/tokens.css`, every palette colour also becomes `var(--
 3. **Convert:**
 
    ```bash
-   python3 plugins/video-studio/skills/pencil-to-hyperframes/scripts/pencil_to_hyperframes.py <video>/design/export/search.html \
+   uv run plugins/video-studio/skills/pencil-to-hyperframes/scripts/pencil_to_hyperframes.py <video>/design/export/search.html \
      --project <video>/animations/<project> --name search --prefix kf \
      --pen-dir <video>/design --tokens docs/style/tokens.css --duration 8
    ```
@@ -57,6 +57,6 @@ With the "KF 03 · Buscar" frame of the RAG video: 96 layers with an id, 76 colo
 
 ## Watch out
 
-- **The Pencil MCP:** with the `.pen`'s explicit path (`uri`), `execute` reads and exports that file without changing the one open in the app (checked on 11-11 with another project open). If the path does not exist, it acts on the active `.pen`: check `get_app_state` first.
+- **The Pencil MCP:** with the `.pen`'s explicit path (`uri`), `execute` reads and exports that file without changing the one open in the app (checked on 11-11 with another project open). If the path does not exist, it acts on the active `.pen`, for writing too: it does not create the file, it puts the nodes into whatever document is open (this happened on 05-12, in another project's) and `Export` writes next to it. For a new design, create and open the `.pen` in the app first and check with `get_app_state` that it is listed.
 - **Do not edit a `.pen` by any means other than the MCP:** it gets corrupted.
 - **Positions inside a flex layout** do not appear in the HTML as coordinates: if an element moves between frames because the layout changes, `states.json` reports it as a style change of the container, not as `left`/`top`. To move it precisely, measure it in the `snapshot`.

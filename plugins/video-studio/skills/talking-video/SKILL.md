@@ -7,7 +7,7 @@ description: Edits videos of someone talking to camera or in voice-over (talking
 
 Reply in the user's language.
 
-**Paths:** `<skill-dir>` is the folder that contains this `SKILL.md`. Replace it with that folder's absolute path in every command, and run the commands from the user's project folder. If a script this skill names is missing, stop and tell the user which one, and suggest reinstalling the skill. Do not rewrite it, do not do its step by hand, and do not search for, download or use a copy from anywhere else (another folder, the repository, the web). Stop even if you cannot ask the user: end with that message. Scripts run with `uv run` declare their own dependencies ([uv](https://docs.astral.sh/uv/) installs them the first time, which needs network).
+**Paths:** `<skill-dir>` is the folder that contains this `SKILL.md`. Replace it with that folder's absolute path in every command, and run the commands from the user's project folder. If a script this skill names is missing, stop and tell the user which one, and suggest reinstalling the skill. Do not rewrite it, do not do its step by hand, and do not search for, download or use a copy from anywhere else (another folder, the repository, the web). Stop even if you cannot ask the user: end with that message. Every script runs with `uv run`, which brings Python 3.10 or later if it is missing and installs the dependencies the script declares the first time ([uv](https://docs.astral.sh/uv/); that first run needs network).
 
 ## Check requirements
 

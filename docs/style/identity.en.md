@@ -2,13 +2,13 @@
 
 *[Español](identity.md)*
 
-> **Status:** proposal, pending a choice of direction. Once one is chosen, remove the other two and make this the official guide used by the `visual-identity` skill.
+> **Status:** in force since 2026-12-05: dark modern. This is the guide the `visual-identity` skill applies; directions A, B and C, proposed with it on 2026-10-31, were dropped.
 
 ## Priority
 
 Make the video **visual, bold and modern**. It is fine if it looks AI-made; what we want to avoid is a generic or templated look. Real data and resources are better than filler illustrations (see `docs/open-resources.md`).
 
-## D. Dark modern (used in the first test, scene 3 of the RAG video)
+## Dark modern
 
 | Token | Value |
 |---|---|
@@ -40,55 +40,7 @@ CSS variables: [`tokens.css`](tokens.css). It holds the palette under its own na
 - ✅ Intentional imperfection: hand-drawn strokes, texture, varied rhythm.
 - ✅ A point of view in the script: «yo haría esto» (I'd do this), «esto está sobrevalorado» (this is overrated).
 
-## Three proposed directions
-
-### A. Engineer's notebook
-
-Explain things as if on a whiteboard or in a notebook: approachable, handmade, and very different from typical AI content.
-
-| Token | Value |
-|---|---|
-| Background | Warm paper `#F3EEE3` with subtle texture |
-| Ink | `#1C1B19` |
-| Accent | Rust orange `#D9481C` |
-| Secondary | Pencil blue `#2F5D8A` |
-| Headings | Young Serif |
-| Labels and code | IBM Plex Mono |
-| Shapes | Irregular rough.js-style strokes, hand-drawn arrows, marker underlines |
-| Motion | Strokes draw on (stroke reveal), smooth easing, slight stroke jitter |
-| Signature | Each chapter title is "handwritten"; page number in the corner |
-
-### B. Amber terminal
-
-Amber phosphor monitor aesthetic: technical, distinctive, ideal for a developer audience.
-
-| Token | Value |
-|---|---|
-| Background | Warm near-black `#0E0D0B` |
-| Primary | Amber `#FFB000` |
-| Secondary | Stone gray `#8A857C` |
-| Alert | Red `#FF5A36` |
-| Typeface | JetBrains Mono throughout; headings in uppercase |
-| Shapes | Boxes with ASCII borders (`┌─┐`), block progress bars |
-| Motion | Character-by-character typing, hard cuts (steps, no easing), blinking cursor, very subtle scanlines |
-| Signature | `$ ` prompt before each chapter; mechanical key sound on transitions |
-
-### C. Swiss editorial
-
-A design magazine: clean, oversized typography, lots of space. Serious and premium.
-
-| Token | Value |
-|---|---|
-| Background | Off-white `#F5F4F0` |
-| Text | `#111111` |
-| Accent | Signal red `#E63312` |
-| Secondary | Gray `#9A9A96` |
-| Typeface | Archivo (oversized headings, weight 800) + Archivo Narrow (labels) |
-| Shapes | 12-column grid, geometric rectangles and arrows, oversized chapter numbers ("03") |
-| Motion | Grid-aligned slides, expo-out easing, staggered entrances |
-| Signature | Oversized chapter number enters from the edge; red line sweeps across the screen |
-
-## Voice and sound (shared)
+## Voice and sound
 
 - Voice: your own recorded voice (recommended for identity) or an ElevenLabs clone of your voice. If using a catalog voice, choose one and use it every time.
 - Pace: ~150 words/minute, with pauses before key ideas.

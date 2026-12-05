@@ -32,7 +32,7 @@ Con `--tokens docs/style/tokens.css`, además, cada color de la paleta pasa a `v
 3. **Convertir:**
 
    ```bash
-   python3 plugins/video-studio/skills/pencil-to-hyperframes/scripts/pencil_to_hyperframes.py <vídeo>/design/export/buscar.html \
+   uv run plugins/video-studio/skills/pencil-to-hyperframes/scripts/pencil_to_hyperframes.py <vídeo>/design/export/buscar.html \
      --project <vídeo>/animations/<proyecto> --name buscar --prefix kf \
      --pen-dir <vídeo>/design --tokens docs/style/tokens.css --duration 8
    ```
@@ -57,6 +57,6 @@ Con el fotograma «KF 03 · Buscar» del vídeo de RAG: 96 capas con id, 76 colo
 
 ## Cuidado
 
-- **El MCP de Pencil:** con la ruta explícita (`uri`) del `.pen`, `execute` lee y exporta ese fichero sin cambiar el que está abierto en la app (comprobado el 11-11 con otro proyecto abierto). Si la ruta no existe, actúa sobre el `.pen` activo: mira antes `get_app_state`.
+- **El MCP de Pencil:** con la ruta explícita (`uri`) del `.pen`, `execute` lee y exporta ese fichero sin cambiar el que está abierto en la app (comprobado el 11-11 con otro proyecto abierto). Si la ruta no existe, actúa sobre el `.pen` activo, también para escribir: no crea el fichero, mete los nodos en el documento que esté abierto (pasó el 05-12, en el de otro proyecto) y `Export` escribe junto a él. Para un diseño nuevo, crea y abre antes el `.pen` en la app y comprueba con `get_app_state` que sale en la lista.
 - **No edites un `.pen` por otra vía** que no sea el MCP: se corrompe.
 - **Las posiciones dentro de un layout flex** no salen en el HTML como coordenadas: si un elemento se mueve entre fotogramas porque cambia el layout, `states.json` lo dice como cambio de estilo del contenedor, no como `left`/`top`. Para moverlo con precisión, mídelo en el `snapshot`.

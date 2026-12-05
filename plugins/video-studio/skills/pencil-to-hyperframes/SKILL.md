@@ -7,7 +7,7 @@ description: Turns frames designed in Pencil (pen.dev) into HyperFrames composit
 
 Reply in the user's language. Full guide: `references/06-pencil-to-hyperframes.md`.
 
-**Paths:** `<skill-dir>` is the folder that contains this `SKILL.md`. Replace it with that folder's absolute path in every command, and run the commands from the user's project folder. Files in `references/` are in that folder too. If a script this skill names is missing, stop and tell the user which one, and suggest reinstalling the skill. Do not rewrite it, do not do its step by hand, and do not search for, download or use a copy from anywhere else (another folder, the repository, the web). Stop even if you cannot ask the user: end with that message.
+**Paths:** `<skill-dir>` is the folder that contains this `SKILL.md`. Replace it with that folder's absolute path in every command, and run the commands from the user's project folder. Files in `references/` are in that folder too. If a script this skill names is missing, stop and tell the user which one, and suggest reinstalling the skill. Do not rewrite it, do not do its step by hand, and do not search for, download or use a copy from anywhere else (another folder, the repository, the web). Stop even if you cannot ask the user: end with that message. Every script runs with `uv run`, which brings Python 3.10 or later if it is missing and installs the dependencies the script declares the first time ([uv](https://docs.astral.sh/uv/); that first run needs network).
 
 ## Safety with the Pencil MCP
 
@@ -24,7 +24,7 @@ Reply in the user's language. Full guide: `references/06-pencil-to-hyperframes.m
 3. **Convert:**
 
    ```bash
-   python3 "<skill-dir>/scripts/pencil_to_hyperframes.py" <export>.html \
+   uv run "<skill-dir>/scripts/pencil_to_hyperframes.py" <export>.html \
      --project <project> --name <scene> --prefix <short> \
      --pen-dir <video>/design --tokens "<skill-dir>/references/tokens.css" --duration <s> [--draft --at 0,<s>,<s>]
    ```

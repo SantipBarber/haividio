@@ -8,22 +8,39 @@ Cada PR fusionado añade aquí una línea. El detalle de cada prueba está en [d
 
 ## Sin publicar
 
-### Añadido
-
-- `vault/`: segundo cerebro del proyecto en Obsidian (producto, arquitectura, componentes, hitos, funcionalidades, decisiones, calidad, pendientes, investigación, forma de trabajo, brechas y hoja de ruta), con la configuración de la bóveda en `.obsidian/` para abrir el repo entero.
-
 ### Pendiente
 
 Pruebas de la 0.3.0 que faltan (casillas en `docs/testing.md`):
 
 - [ ] Ver el SRT generado por `make_captions.py` sobre el vídeo.
 - [ ] Ver en movimiento una transición del catálogo de HyperFrames montada en una escena (el vídeo de RAG v2 usa un fundido propio).
-- [ ] `check_render.py`: controles de texto cortado y de letra de 20 px frente a 32 px.
-- [ ] `duck_music.py`: el control a volumen 0,6, que debe fallar.
-- [ ] `pencil_to_hyperframes.py`: un diseño con `<img>`, SVG, instancias y una fuente que no sea Geist.
-- [ ] Windows, Codex y Cursor.
+- [ ] Oír un empalme hecho desde la skill.
+- [ ] `pencil_to_hyperframes.py`: un diseño con `<img>`, SVG, instancias y una fuente que no sea Geist (hace falta un `.pen` propio abierto en Pencil).
+- [ ] `check_render.py` en un vídeo hablado; en demos de pantalla, que el aviso de letra pequeña sirva.
+- [ ] OpenCode (no arrancó en este equipo el 05-12), Windows, Codex y Cursor.
 
 Siguiente tirada posible: shorts verticales, voz local para borradores (Kokoro-82M), versión en inglés de un vídeo, retención de YouTube por escena, render por escena, música libre y transcripción local con whisper.cpp.
+
+## 0.5.1 — 2026-12-05
+
+### Añadido
+
+- `vault/`: segundo cerebro del proyecto en Obsidian (producto, arquitectura, componentes, hitos, funcionalidades, decisiones, calidad, pendientes, investigación, forma de trabajo, brechas y hoja de ruta), con la configuración de la bóveda en `.obsidian/` para abrir el repo entero.
+
+### Cambiado
+
+- Todos los scripts de las skills se ejecutan con `uv run` en guías y skills, y piden Python 3.10 o posterior (uv lo trae si falta). README y guía de Windows instalan uv.
+- La identidad visual pasa de propuesta a vigente: moderno oscuro con Geist. Se quitan las direcciones A, B y C.
+- El README lista las seis skills (faltaba `pencil-to-hyperframes`) y `docs/other-agents.md` dice seis, no cinco.
+- La guía de Pencil avisa de que `execute` con la ruta de un `.pen` que no existe escribe en el documento activo.
+
+### Probado
+
+- `duck_music.py`: control a volumen 0,6 (97 tramos marcados frente a 44).
+- `hyperframes check` sin avisos con texto de 32 y 40 px; el de 20 px y el que se sale del encuadre, marcados.
+- `check_render.py`: controles de texto cortado y de letra pequeña; planos del vídeo de RAG v2 entero frente a `timeline.json` (13 de 18 sin `--timeline`); una demo de pantalla, donde el aviso de letra pequeña no sirve.
+- Miniatura de 3840×2160 y 18 MB por la API en un vídeo privado de prueba, borrado después.
+- Activación de `faceless-video` con pi (GLM-5.3 Flash): para sin scripts y los usa con ellos.
 
 ## 0.5.0 — 2026-11-25
 

@@ -10,7 +10,7 @@ updated: 2026-12-05
 
 Volver a [[Mapa del proyecto]] · Siguiente: [[Brechas]] → [[Hoja de ruta]]
 
-**A 2026-12-05.** Plugin `video-studio` **0.5.0** (2026-11-25), 42 PR fusionados, sin PR abiertos y sin commits en `main` desde el 2026-11-25. Un vídeo publicado y una demo privada terminada.
+**A 2026-12-05.** Plugin `video-studio` **0.5.1** (2026-12-05, [[H10 Fase 1 y plugin 0.5.1]]), 44 PR. Un vídeo publicado y una demo privada terminada.
 
 ## Funciona (probado)
 - **Vídeo sin cara de principio a fin** con Claude Code: el [[Vídeo de RAG]] v2 (6:17, −14,3 LUFS) publicado el 2026-11-14.
@@ -23,11 +23,9 @@ Volver a [[Mapa del proyecto]] · Siguiente: [[Brechas]] → [[Hoja de ruta]]
 - **Web** bilingüe que se publica sola en ~25 s; repositorio con contribución, plantillas y código de conducta.
 
 ## A medias
-- 17 casillas abiertas en `docs/testing.md`, 3 de ellas solo las puede hacer una persona (ver un SRT, ver una transición en movimiento y oír un empalme) ([[Pruebas pendientes]]).
+- 9 casillas abiertas en `docs/testing.md` (eran 17), 3 de ellas solo las puede hacer una persona (ver un SRT, ver una transición en movimiento y oír un empalme) ([[Pruebas pendientes]]).
 - Workflows 1 y 2 documentados, sin vídeo de ejemplo en el repo.
-- Identidad visual usada pero sin confirmar en su guía.
 - Windows documentado, sin probar.
-- Documentación con desfases menores ([[Estado de la documentación]]).
 
 ## Falta
 - Un vídeo completo con un agente que no sea Claude Code; Codex y Cursor sin probar.

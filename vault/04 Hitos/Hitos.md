@@ -35,6 +35,7 @@ views:
 | [[H07 Plugin 0.3.0]] | 2026-11-11 | 0.3.0 | #22–#32 |
 | [[H08 Changelog y vídeo de RAG v2]] | 2026-11-12 a 18 | (0.4.0) | #33–#39 |
 | [[H09 Skills autónomas]] | 2026-11-24 a 25 | 0.4.0 – 0.5.0 | #40–#42 |
+| [[H10 Fase 1 y plugin 0.5.1]] | 2026-12-05 | 0.5.1 | #43–#44 |
 
 Desde el 2026-11-25 no hay commits en `main` (a 2026-12-05).
 

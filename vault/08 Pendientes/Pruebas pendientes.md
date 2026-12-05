@@ -16,16 +16,15 @@ Volver a [[Backlog]] · Método: [[Plan de pruebas]]
 - [ ] Oír un empalme hecho desde la skill ([[splice_voice]]).
 
 ## Las puede hacer un agente
-- [ ] [[duck_music]]: control a volumen 0,6 (deben salir muchos tramos marcados).
-- [ ] [[check_render]]: control de texto cortado; letra de 20 px marcada y de 32 px no; comparar planos del vídeo entero con `timeline.json`; probarlo en un vídeo hablado y en una demo.
-- [ ] [[pencil_to_hyperframes]]: diseño con `<img>`, SVG e instancias; una fuente que no sea Geist.
-- [ ] Bloques `code-typing`, `code-diff` y `cursor-zoom-follow`; `hyperframes check` sin avisos con 32 y 40 px.
-- [ ] Subir por la API una miniatura de 3840×2160 (límite de 50 MB) en un vídeo de prueba.
-- [ ] Activación de [[faceless-video]] con otros agentes y modelos.
+- [ ] [[check_render]] en un vídeo hablado (workflow 1). En demos de pantalla, el aviso de letra pequeña salta con el texto de la interfaz (4.573 avisos en una demo de 8 min): hay que ajustarlo ([[Backlog]]).
+- [ ] [[pencil_to_hyperframes]]: diseño con `<img>`, SVG e instancias; una fuente que no sea Geist. Hace falta un `.pen` propio abierto en Pencil.
+- [ ] Bloques `code-typing`, `code-diff` y `cursor-zoom-follow`.
+
+**Hechas el 2026-12-05 (0.5.1):** control de [[duck_music]] a 0,6 (97 tramos frente a 44); controles de texto cortado y letra pequeña de [[check_render]]; planos del vídeo entero (13 de 18 sin `--timeline`: no ve los fundidos a negro); `hyperframes check` sin avisos con 32 y 40 px; miniatura 4K de 18 MB por la API; activación de [[faceless-video]] con pi.
 
 ## Plataformas
 - [ ] Windows (WhisperX de cero, RapidOCR, PySceneDetect, HyperFrames).
-- [ ] Codex y Cursor.
+- [ ] OpenCode (no arrancó en este equipo el 2026-12-05: modelo no disponible y sin clave), Codex y Cursor.
 - [ ] Instalar WhisperX de cero en otro equipo.
 
 ## Fuentes

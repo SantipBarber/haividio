@@ -63,8 +63,8 @@ Save `{"text", "duration", "words"}` in a `.words.json` file next to the mp3. [`
 [`plugins/video-studio/skills/faceless-video/scripts/tts.py`](../plugins/video-studio/skills/faceless-video/scripts/tts.py) does all of this: it sends `language_code` (`es` by default), applies the pronunciation map and saves the mp3, the timings, the settings and the credits it cost.
 
 ```bash
-python3 plugins/video-studio/skills/faceless-video/scripts/tts.py say out/test "Test text" --voice-env ELEVENLABS_VOICE_ID_MINE
-python3 plugins/video-studio/skills/faceless-video/scripts/tts.py file audio/voice/scene-3 scene-3.txt --pron pronunciation.json --scene 3
+uv run plugins/video-studio/skills/faceless-video/scripts/tts.py say out/test "Test text" --voice-env ELEVENLABS_VOICE_ID_MINE
+uv run plugins/video-studio/skills/faceless-video/scripts/tts.py file audio/voice/scene-3 scene-3.txt --pron pronunciation.json --scene 3
 ```
 
 **`speed` does nothing with `eleven_v4`:** at 1.0, 1.06 and 1.1 the same 343-character text lasted 22.6, 22.6 and 22.1 s. To speed up, run `ffmpeg -i voice.mp3 -filter:a atempo=1.06 voice-fast.mp3` after generating: it keeps the pitch and costs no credits. Divide the `words.json` timings by the same factor.
@@ -99,9 +99,9 @@ Regenerating a scene changes everything already approved. [`plugins/video-studio
 
 ```bash
 # An entire phrase
-python3 plugins/video-studio/skills/faceless-video/scripts/splice_voice.py phrase audio/scene-3 audio/approved-take "Tardó unos" "cargada."
+uv run plugins/video-studio/skills/faceless-video/scripts/splice_voice.py phrase audio/scene-3 audio/approved-take "Tardó unos" "cargada."
 # The same words from one take in several sentences
-python3 plugins/video-studio/skills/faceless-video/scripts/splice_voice.py word audio/scene-3 audio/approved-take "por api" all
+uv run plugins/video-studio/skills/faceless-video/scripts/splice_voice.py word audio/scene-3 audio/approved-take "por api" all
 ```
 
 - **Include the previous word** if it runs into the target word: in «por api», cutting before «por» landed in silence, while cutting between «por» and «api» did not.

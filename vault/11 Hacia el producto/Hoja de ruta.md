@@ -18,6 +18,7 @@ Volver a [[Mapa del proyecto]] · Brechas: [[Brechas]] · Decisiones: [[Decision
 - Decidir el Python mínimo y unificar `uv run` en las guías.
 - Pasar a `learnings.md` lo aprendido en #40-#42.
 - **Salida:** «Pendiente» del changelog vacío o con dueño; plugin 0.5.1.
+- **Estado (2026-12-05):** 0.5.1 publicada ([[H10 Fase 1 y plugin 0.5.1]]). Quedan con dueño: las tres pruebas de oír o ver (el mantenedor), Pencil con un `.pen` propio abierto en la app, y bloques de código y `check_render` en un vídeo hablado (un agente).
 
 ## Fase 2 · Cualquier agente, cualquier sistema
 - Un vídeo corto completo con pi u OpenCode, anotando qué falla.

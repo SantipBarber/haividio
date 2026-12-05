@@ -44,7 +44,7 @@ Claves (ElevenLabs, Google) en un `.env` en la raíz; está en `.gitignore`. Los
 
 ```bash
 # 1. Herramientas base
-brew install ffmpeg node        # Node 22 o superior
+brew install ffmpeg node uv     # Node 22 o superior; uv ejecuta los scripts de las skills
 git clone https://github.com/SantipBarber/haividio.git
 cd haividio
 
@@ -70,6 +70,7 @@ winget install GitHub.GitLFS
 winget install OpenJS.NodeJS.LTS   # Node 22 o superior
 winget install Gyan.FFmpeg
 winget install Python.Python.3.12
+winget install astral-sh.uv        # ejecuta los scripts de las skills
 # cerrar y abrir PowerShell para que se actualice el PATH
 git lfs install
 git clone https://github.com/SantipBarber/haividio.git
@@ -97,6 +98,7 @@ Tienen nombre en inglés y se activan igual si pides las cosas en español o en 
 | `faceless-video` | Investigación, guion, voz, animación y render |
 | `visual-identity` | Aplica la identidad del canal y evita lo genérico |
 | `publish-youtube` | Título, capítulos, miniatura y subida como privado |
+| `pencil-to-hyperframes` | Convierte fotogramas diseñados en Pencil en composiciones de HyperFrames |
 
 ## Guías
 

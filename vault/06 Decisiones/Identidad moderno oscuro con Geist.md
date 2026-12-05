@@ -1,6 +1,6 @@
 ---
 type: decisión
-status: en curso
+status: vigente
 fecha: 2026-10-31
 tags: [identidad, diseño]
 aliases: [dirección D]
@@ -25,7 +25,7 @@ D, la usada en todo el vídeo de RAG, en la miniatura y en la web: fondo `#07080
 Técnica y sobria, legible en móvil y lejos de los clichés de IA (degradados morados, cerebros, Inter).
 
 ## Pendiente
-La guía dice «Estado: propuesta, pendiente de elegir dirección»: hay que confirmar D y borrar A, B y C ([[Decisiones pendientes]]).
+Confirmada el 2026-12-05: la guía pasa a vigente y se quitan A, B y C (0.5.1).
 
 ## Fuentes
 - `docs/style/identity.md`, `docs/style/tokens.css`, `memory/conventions.md` (2026-10-31 [estilo])
