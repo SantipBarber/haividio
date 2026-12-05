@@ -1,6 +1,6 @@
 ---
 name: visual-identity
-description: Applies the channel's visual identity (palette, typefaces, motion, signature) to animations, scenes and thumbnails so they look visual, bold and modern, not generic. Use it whenever you create an animation, scene, overlay or thumbnail. Also when the user writes in Spanish, e.g. "hazme una miniatura", "anima esta escena", "estilo del canal", "identidad visual", "que no parezca genérico".
+description: Applies the channel's visual identity (palette, typefaces, motion) to animations, scenes, overlays and thumbnails so they don't look generic. Use it whenever you create one. Spanish: «hazme una miniatura», «estilo del canal».
 ---
 
 # Visual identity

@@ -1,6 +1,6 @@
 ---
 name: choose-video-tool
-description: Decides which tool to use for a video (editing takes, adding animations, faceless video, shorts, product demos, publishing to YouTube) and explains how to use it. Use it when starting any video or when the user asks "what do I make this with?". Also when the user writes in Spanish, e.g. "¿con qué hago este vídeo?", "quiero hacer un vídeo", "qué herramienta uso", "editar mis tomas", "hacer un short".
+description: Picks the tool for a video (editing takes, animations, faceless video, shorts, demos, YouTube) and explains how to use it. Use it when starting a video or when asked what to make one with. Spanish: «¿con qué hago este vídeo?», «quiero hacer un vídeo», «qué herramienta uso».
 ---
 
 # Choose the video tool

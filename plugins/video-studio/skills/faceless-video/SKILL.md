@@ -1,6 +1,6 @@
 ---
 name: faceless-video
-description: Produces faceless videos (animated explainers, technical outreach, shorts) from scratch - research, scene-by-scene script, voice-over, animations with HyperFrames or Remotion, render and subtitles. Use it too for a single step on a video that is already edited - lowering (ducking) background music under a voice-over, comparing a voice-over with its script, replacing a sentence of it with an approved take, or the visual review of a render (cut-off or small text, missing labels, still stretches). Not the review before publishing to YouTube (skill publish-youtube). Also when the user writes in Spanish, e.g. "vídeo sin cara", "vídeo explicativo", "hazme un short", "guion por escenas", "vídeo animado con voz en off", "baja la música cuando habla la voz", "busca textos cortados o tramos quietos en el render".
+description: Makes faceless videos (animated explainers, shorts) from scratch: script by scenes, voice-over, HyperFrames or Remotion animations, render and subtitles. Also single steps on an edited video: ducking music under the voice, checking or splicing the voice-over, visual review of a render (cut-off or small text, still stretches); not the review before YouTube. Spanish: «vídeo explicativo», «hazme un short», «baja la música cuando habla la voz», «busca textos cortados en el render».
 ---
 
 # Faceless video

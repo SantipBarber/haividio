@@ -90,6 +90,13 @@ Claude Code (Sonnet), empty folder, request in Spanish without naming the skill,
 - [x] It does not take activations from `talking-video` (6 of 6), `choose-video-tool` (3 of 3), `publish-youtube` (10 of 10) or `visual-identity` (2 of 2). A first version, with «revisa el vídeo ya montado» as an example, took over the review before YouTube (3 of 3).
 - [x] This activation with other agents and models (05-12, Claude). pi 1.5.2 with GLM-5.3 Flash, empty folder with spaces and «ñ»: without scripts it stops 2 of 2 (ducking and render review) and leaves no files; with scripts it uses `duck_music.py` (1 of 1). It finds the repository's six skills. OpenCode 2.2.5 did not start on this computer (model unavailable, no key); in #41 it stopped 3 of 3.
 
+### Short headers for the six skills
+
+The descriptions go from 3,290 to 2,037 characters (what the agent always loads). Claude Code (Sonnet), empty folder, plugin through `--plugin-dir` with the installed one disabled, 18 requests in Spanish that do not name the skill: two per skill (three for `publish-youtube` and five for `faceless-video`, with the loose steps and the review before YouTube) and two unrelated to video (05-12, Claude).
+
+- [x] New headers: 36 of 36 load the expected skill (two rounds) and the two unrelated requests load none. Control with the previous headers: 18 of 18.
+- [ ] The same tests with pi and OpenCode.
+
 ### Voice and cut scripts inside the skills
 
 Synthetic audio, folder with spaces and «ñ», macOS (25 Nov, Claude).
