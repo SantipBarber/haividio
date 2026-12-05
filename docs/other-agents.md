@@ -16,7 +16,7 @@ cd haividio
 claude    # o codex, opencode, pi, Cursor…
 ```
 
-El agente lee `AGENTS.md` (Claude Code, a través de `CLAUDE.md`) y encuentra las cinco skills sin instalar nada. pi solo carga las skills de un proyecto en el que confías: acepta cuando lo pregunte, o arráncalo con `pi --approve`.
+El agente lee `AGENTS.md` (Claude Code, a través de `CLAUDE.md`) y encuentra las seis skills sin instalar nada. pi solo carga las skills de un proyecto en el que confías: acepta cuando lo pregunte, o arráncalo con `pi --approve`.
 
 ## En cualquier proyecto (instalación global)
 
@@ -30,7 +30,7 @@ Para usar las skills fuera del repositorio, enlázalas en la carpeta global de c
 
 pi instala el repositorio como paquete: lee el campo `pi` de `package.json`, que apunta a las skills. Para actualizar, `pi update`. Con el enlace simbólico, basta un `git pull` en el repositorio.
 
-Cada skill lleva en su carpeta los scripts que ejecuta (`scripts/`) y las guías que cita (`references/`, copias en inglés de `docs/`). Fuera del repositorio, el agente no tiene `AGENTS.md`, ni la memoria, ni el resto de guías. Los scripts con dependencias (`duck_music.py`, `check_render.py`, `check_voice.py`, `detect_glitches.py`) se ejecutan con [uv](https://docs.astral.sh/uv/). Para producir un vídeo completo, trabaja dentro del repositorio.
+Cada skill lleva en su carpeta los scripts que ejecuta (`scripts/`) y las guías que cita (`references/`, copias en inglés de `docs/`). Fuera del repositorio, el agente no tiene `AGENTS.md`, ni la memoria, ni el resto de guías. Todos los scripts se ejecutan con `uv run` ([uv](https://docs.astral.sh/uv/)), que trae Python 3.10 o posterior si falta e instala las dependencias que declara cada script. Para producir un vídeo completo, trabaja dentro del repositorio.
 
 ## Qué se ha probado
 

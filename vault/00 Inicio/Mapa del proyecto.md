@@ -23,7 +23,7 @@ updated: 2026-12-05
 [[Componentes]]: [[HyperFrames]] · [[Remotion]] · [[ElevenLabs]] · [[video-use]] · [[WhisperX]] · [[youtubeuploader]] · [[Pencil]] · [[FFmpeg]] · [[RapidOCR]] · [[PySceneDetect]] · [[Qwen3-TTS]] · [[whisper-cpp y Parakeet]] · [[Playwright]] · [[GSAP]] · [[rclone]] · [[Cloudflare Workers]] · [[uv y PEP 723]] · [[Licencias y dependencias]]
 
 ## 4 · Hitos
-[[Hitos]]: H01 → H09 hechos (2026-10-31 a 2026-11-25) · último: **[[H09 Skills autónomas]]** (plugin 0.5.0)
+[[Hitos]]: H01 → H10 hechos (2026-10-31 a 2026-12-05) · último: **[[H10 Fase 1 y plugin 0.5.1]]** (plugin 0.5.1)
 
 ## 5 · Funcionalidades
 [[Funcionalidades]]
@@ -32,7 +32,7 @@ updated: 2026-12-05
 - **Scripts:** [[tts]] · [[check_voice]] · [[splice_voice]] · [[detect_glitches]] · [[duck_music]] · [[check_render]] · [[make_captions]] · [[check_publishing]] · [[pencil_to_hyperframes]] · [[build_root]] · [[sync_skill_references]]
 
 ## 6 · Decisiones
-[[Decisiones]] (24 tomadas) · [[Decisiones pendientes]] (8)
+[[Decisiones]] (25 tomadas) · [[Decisiones pendientes]] (4 abiertas)
 
 ## 7 · Calidad
 [[Calidad]]: [[Verificación automática]] · [[Plan de pruebas]] · [[Legibilidad]] · [[Sonoridad y mezcla]] · [[Tiempos de render]] · [[Problemas conocidos]]

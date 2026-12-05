@@ -11,14 +11,14 @@ Reply in the user's language.
 
 ## Source of truth
 
-If the project has its own identity (in the `haividio` repo, `docs/style/identity.md` and `docs/style/tokens.css`), use it. Otherwise, start from `references/identity.md` and `references/tokens.css`. Copy the tokens file to the project's `assets/` and link it from the HyperFrames root composition (or turn it into constants in Remotion). Besides the palette, it sets the theme tokens (`--bg`, `--surface`, `--fg`, `--brand`, `--accent`, `--font-body`…) that HyperFrames catalog components read, so they come out in the channel's colours and Geist instead of Inter. If the identity is still "direction to be chosen", ask the user which one to use before animating.
+If the project has its own identity (in the `haividio` repo, `docs/style/identity.md` and `docs/style/tokens.css`), use it. Otherwise, start from `references/identity.md` and `references/tokens.css`. Copy the tokens file to the project's `assets/` and link it from the HyperFrames root composition (or turn it into constants in Remotion). Besides the palette, it sets the theme tokens (`--bg`, `--surface`, `--fg`, `--brand`, `--accent`, `--font-body`…) that HyperFrames catalog components read, so they come out in the channel's colours and Geist instead of Inter.
 
 ## Before delivering any scene, check
 
 - [ ] Only palette colours, and the accent only for what matters (≤ 10 % of the screen).
 - [ ] Only the guide's typefaces; no Inter, Poppins or Roboto.
 - [ ] Nothing that looks like a generic template: real data and resources (`references/open-resources.md`) are better than filler icons.
-- [ ] Motion rhythm consistent with the chosen direction, without the same fade+slide repeated everywhere.
+- [ ] Motion rhythm consistent with the identity, without the same fade+slide repeated everywhere.
 - [ ] ≤ 8 words of on-screen text at a time.
 - [ ] The channel signature appears where it belongs (intro, chapter header, transition).
 - [ ] Readable on mobile at 1080p: text that matters ≥ 32 px, the bottom subtitle 40 px, nothing under 28 px (the `hyperframes check` minimum), and enough contrast.

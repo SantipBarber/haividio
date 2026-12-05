@@ -18,8 +18,8 @@ Meta implícita del proyecto: que cualquiera, con cualquier agente, haga un víd
 
 ## 🟠 Importante
 3. **Windows sin probar** pese a la guía y la sección del README.
-4. **Documentación desfasada** (seis skills listadas como cinco, identidad «propuesta», casillas resueltas sin marcar, `learnings.md` parado el 2026-11-14) ([[Estado de la documentación]]).
-5. **Python mínimo indefinido:** cabeceras que piden 3.10 y pruebas con 3.9; guías que mezclan `python3` y `uv run`.
+4. ~~**Documentación desfasada**~~: arreglada en la 0.5.1 ([[Estado de la documentación]]).
+5. ~~**Python mínimo indefinido**~~: decidido, [[uv run para todos los scripts]].
 6. **Sincronía no reutilizable:** [[build_root]] vive en el vídeo de RAG; cada vídeo nuevo tendría que copiarlo y adaptarlo.
 7. **Workflows 1 y 2 sin ejemplo** en el repo.
 

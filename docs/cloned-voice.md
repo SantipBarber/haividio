@@ -63,8 +63,8 @@ Guarda `{"text", "duration", "words"}` en un `.words.json` junto al mp3. Es lo q
 [`plugins/video-studio/skills/faceless-video/scripts/tts.py`](../plugins/video-studio/skills/faceless-video/scripts/tts.py) lo hace todo: manda `language_code` (`es` por defecto), aplica el mapa de pronunciación y guarda el mp3, los tiempos, los ajustes y los créditos que costó.
 
 ```bash
-python3 plugins/video-studio/skills/faceless-video/scripts/tts.py say out/prueba "Texto de prueba" --voice-env ELEVENLABS_VOICE_ID_MIA
-python3 plugins/video-studio/skills/faceless-video/scripts/tts.py file audio/voice/scene-3 escena-3.txt --pron pronunciation.json --scene 3
+uv run plugins/video-studio/skills/faceless-video/scripts/tts.py say out/prueba "Texto de prueba" --voice-env ELEVENLABS_VOICE_ID_MIA
+uv run plugins/video-studio/skills/faceless-video/scripts/tts.py file audio/voice/scene-3 escena-3.txt --pron pronunciation.json --scene 3
 ```
 
 **`speed` no cambia nada con `eleven_v4`:** con 1,0, 1,06 y 1,1, el mismo texto de 343 caracteres duró 22,6, 22,6 y 22,1 s. Para acelerar, `ffmpeg -i voz.mp3 -filter:a atempo=1.06 voz-rapida.mp3` después de generar: no cambia el tono ni gasta créditos. Los tiempos de `words.json` se dividen por el mismo factor.
@@ -99,9 +99,9 @@ Regenerar una escena cambia todo lo ya aprobado. [`plugins/video-studio/skills/f
 
 ```bash
 # Una frase entera
-python3 plugins/video-studio/skills/faceless-video/scripts/splice_voice.py phrase audio/scene-3 audio/approved-take "Tardó unos" "cargada."
+uv run plugins/video-studio/skills/faceless-video/scripts/splice_voice.py phrase audio/scene-3 audio/approved-take "Tardó unos" "cargada."
 # Las mismas palabras de una toma, en varias frases
-python3 plugins/video-studio/skills/faceless-video/scripts/splice_voice.py word audio/scene-3 audio/approved-take "por api" all
+uv run plugins/video-studio/skills/faceless-video/scripts/splice_voice.py word audio/scene-3 audio/approved-take "por api" all
 ```
 
 - **Incluye la palabra anterior** si la palabra se pega a ella: en «por api», cortar antes de «por» cayó en silencio y cortar entre «por» y «api» no.

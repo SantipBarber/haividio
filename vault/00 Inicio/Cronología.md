@@ -26,7 +26,7 @@ Volver a [[Mapa del proyecto]] · Agrupado: [[Hitos]]
 | 2026-11-24 | Valoración de la CLI; skills autónomas; faceless-video ampliada (0.4.0) | #40–#41 · [[H09 Skills autónomas]] |
 | 2026-11-25 | Scripts de voz y cortes en sus skills (0.5.0) | #42 |
 | 2026-11-27 | Análisis de Qwen-Audio-3.1-TTS-Flash frente a Qwen3-TTS (sin empezar la prueba) | [[Voz alternativa a ElevenLabs]] |
-| 2026-12-05 | Este segundo cerebro en Obsidian (rama `docs/obsidian-vault`) | — |
+| 2026-12-05 | Este segundo cerebro en Obsidian; fase 1: `uv run` en todo, identidad D vigente, documentación al día y 9 pruebas cerradas (0.5.1) | #43–#44 · [[H10 Fase 1 y plugin 0.5.1]] |
 
 ## Fuentes
 - `git log`, `gh pr list --state all`, `memory/backlog.md`

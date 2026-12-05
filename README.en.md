@@ -46,7 +46,7 @@ Keys (ElevenLabs, Google) go in a `.env` at the root; it is in `.gitignore`. Hea
 
 ```bash
 # 1. Base tools
-brew install ffmpeg node        # Node 22 or later
+brew install ffmpeg node uv     # Node 22 or later; uv runs the skills' scripts
 git clone https://github.com/SantipBarber/haividio.git
 cd haividio
 
@@ -72,6 +72,7 @@ winget install GitHub.GitLFS
 winget install OpenJS.NodeJS.LTS   # Node 22 or later
 winget install Gyan.FFmpeg
 winget install Python.Python.3.12
+winget install astral-sh.uv        # runs the skills' scripts
 # close and reopen PowerShell so PATH is updated
 git lfs install
 git clone https://github.com/SantipBarber/haividio.git
@@ -99,6 +100,7 @@ They have English names and trigger whether you ask in English or in Spanish; th
 | `faceless-video` | Research, script, voice, animation and render |
 | `visual-identity` | Applies the channel's visual identity and avoids generic looks |
 | `publish-youtube` | Title, chapters, thumbnail and upload as private |
+| `pencil-to-hyperframes` | Turns frames designed in Pencil into HyperFrames compositions |
 
 ## Guides
 

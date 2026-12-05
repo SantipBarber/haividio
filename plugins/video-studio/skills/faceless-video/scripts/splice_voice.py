@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # /// script
-# requires-python = ">=3.9"
+# requires-python = ">=3.10"
 # dependencies = []
 # ///
 """Sustituye un trozo de una locución por una toma ya aprobada, sin gastar créditos de voz.

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # /// script
-# requires-python = ">=3.9"
+# requires-python = ">=3.10"
 # dependencies = []
 # ///
 """Genera voz con ElevenLabs y guarda el mp3 y los tiempos de cada palabra.

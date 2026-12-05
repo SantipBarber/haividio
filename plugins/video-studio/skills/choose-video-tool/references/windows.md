@@ -25,7 +25,7 @@ winget install GitHub.GitLFS
 winget install OpenJS.NodeJS.LTS      # Node 22 or later
 winget install Gyan.FFmpeg            # includes ffprobe
 winget install Python.Python.3.12
-winget install astral-sh.uv           # for video-use (uv sync)
+winget install astral-sh.uv           # video-use (uv sync) and the skills' scripts (uv run)
 winget install yt-dlp.yt-dlp          # talking-video workflow only
 winget install Rclone.Rclone          # upload to Google Drive
 # youtubeuploader is not on winget: download the zip from https://github.com/porjo/youtubeuploader/releases

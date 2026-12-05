@@ -27,13 +27,15 @@ Volver a [[Mapa del proyecto]] · Detalle: [[Memoria del proyecto]] · [[Problem
 - Iterar con `snapshot` y `contact-sheet.jpg`, no con renders.
 - `--video-bitrate 8M` al entregar; Chrome para la vista previa con audio.
 - `snapshot` de cada pieza del catálogo antes de usarla.
+- [[check_render]]: el detector de planos no ve los fundidos a negro (13 de 18 escenas); con `timeline.json`, usar `--timeline` (2026-12-05).
 
 **Publicar**
-- Un token de YouTube por canal; comprobar `snippet.channelTitle`.
+- Un token de YouTube por canal; el nombre del fichero no dice cuál: comprobar el canal **antes** de subir, no solo `snippet.channelTitle` después (2026-12-05).
+- La API acepta miniaturas de 3840×2160 y 18 MB (2026-12-05).
 - Publicar la app OAuth o el token caduca a los 7 días.
 
 **Herramientas**
-- Pencil: siempre la ruta explícita.
+- Pencil: siempre la ruta explícita, de un `.pen` que exista y esté abierto; con una ruta inexistente, `execute` escribe en el documento activo (2026-12-05).
 - Plugin instalado desde GitHub, no desde la carpeta ([[Instalar el plugin desde GitHub]]).
 - Cifras de tokens: revisarlas con el idioma y el tipo de texto reales («500 páginas» son ~300 en español técnico).
 
