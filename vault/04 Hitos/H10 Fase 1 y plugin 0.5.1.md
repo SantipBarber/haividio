@@ -10,7 +10,7 @@ updated: 2026-12-05
 
 # H10 Fase 1 y plugin 0.5.1
 
-Volver a [[Hitos]] · Anterior: [[H09 Skills autónomas]] · Plan: [[Hoja de ruta]]
+Volver a [[Hitos]] · Anterior: [[H09 Skills autónomas]] · Siguiente: [[H11 Cabeceras cortas y plugin 0.5.2]] · Plan: [[Hoja de ruta]]
 
 **Qué.** Primera fase de la [[Hoja de ruta]]: consolidar la 0.5 antes de la siguiente tirada.
 

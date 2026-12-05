@@ -10,7 +10,7 @@ updated: 2026-12-05
 
 Volver a [[Mapa del proyecto]] · Siguiente: [[Brechas]] → [[Hoja de ruta]]
 
-**A 2026-12-05.** Plugin `video-studio` **0.5.1** (2026-12-05, [[H10 Fase 1 y plugin 0.5.1]]), 44 PR. Un vídeo publicado y una demo privada terminada.
+**A 2026-12-05.** Plugin `video-studio` **0.5.2** (2026-12-05, [[H11 Cabeceras cortas y plugin 0.5.2]]), 45 PR. Un vídeo publicado y una demo privada terminada.
 
 ## Funciona (probado)
 - **Vídeo sin cara de principio a fin** con Claude Code: el [[Vídeo de RAG]] v2 (6:17, −14,3 LUFS) publicado el 2026-11-14.
@@ -20,6 +20,7 @@ Volver a [[Mapa del proyecto]] · Siguiente: [[Brechas]] → [[Hoja de ruta]]
 - **Publicación** con youtubeuploader, ficha validada ([[check_publishing]]), SRT y capítulos ([[make_captions]]), app OAuth en producción.
 - **Pencil → HyperFrames** con estados y borrador ([[pencil_to_hyperframes]]).
 - **Skills autónomas** que funcionan fuera del repo en Claude Code, pi y OpenCode, y paran si falta un script (9 de 9) ([[H09 Skills autónomas]]).
+- **Plugin ligero:** las seis cabeceras suman 2.037 caracteres (unos 520 tokens) y se activan con encargos en español sin nombrarlas (36 de 36 con Sonnet).
 - **Web** bilingüe que se publica sola en ~25 s; repositorio con contribución, plantillas y código de conducta.
 
 ## A medias

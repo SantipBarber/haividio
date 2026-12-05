@@ -29,6 +29,10 @@ Al empezar cualquier sesión, lee `memory/learnings.md`, `memory/conventions.md`
 
 Cada PR añade su línea a `CHANGELOG.md` y a `CHANGELOG.en.md`, en «Sin publicar», y quita de «Pendiente» lo que resuelva. Al subir la versión del plugin, «Sin publicar» pasa a ser esa versión con su fecha.
 
+## Segundo cerebro (`vault/`)
+
+`vault/` es el mapa del proyecto en Obsidian (empieza en `vault/00 Inicio/Mapa del proyecto.md`). Cada PR que suba la versión, tome una decisión o cierre pendientes lo actualiza en el mismo PR: `Estado del proyecto`, `Cronología` y, según el caso, un hito nuevo en `04 Hitos/`, una nota en `06 Decisiones/` o `08 Pendientes/`. Las notas enlazan con `[[nombre]]`: comprueba que no quedan enlaces rotos ni notas sueltas, y que no entra nada privado (el repositorio es público).
+
 ## Guías en dos idiomas
 
 Las guías de `docs/` tienen su versión en inglés al lado (`nombre.en.md`), igual que `README.en.md`. Un cambio en una guía va en las dos.
