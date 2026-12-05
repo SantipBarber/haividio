@@ -1,0 +1,33 @@
+{
+  "carpeta_vault": "vault",
+  "nombre_snippet": "haividio",
+  "carpetas": [
+    {"nombre": "00 Inicio",            "icono": "LiHouse",        "color": "#E5484D"},
+    {"nombre": "01 Producto",          "icono": "LiClapperboard", "color": "#F76B15"},
+    {"nombre": "02 Arquitectura",      "icono": "LiNetwork",      "color": "#FFB224"},
+    {"nombre": "03 Componentes",       "icono": "LiBoxes",        "color": "#A3B33F"},
+    {"nombre": "04 Hitos",             "icono": "LiFlag",         "color": "#30A46C"},
+    {"nombre": "05 Funcionalidades",   "icono": "LiSparkles",     "color": "#12A594"},
+    {"nombre": "06 Decisiones",        "icono": "LiScale",        "color": "#0090FF"},
+    {"nombre": "07 Calidad",           "icono": "LiGauge",        "color": "#3E63DD"},
+    {"nombre": "08 Pendientes",        "icono": "LiListTodo",     "color": "#8E4EC6"},
+    {"nombre": "09 Investigación",     "icono": "LiFlaskConical", "color": "#D6409F"},
+    {"nombre": "10 Forma de trabajo",  "icono": "LiWrench",       "color": "#8D8D86"},
+    {"nombre": "11 Hacia el producto", "icono": "LiRocket",       "color": "#E54666"},
+    {"nombre": "_adjuntos",            "icono": "LiPaperclip",    "color": "#8D8D86"}
+  ],
+  "color_vault": "#D4FF3A",
+  "iconos_raiz": {
+    "docs":            ["LiFileText",     "#8D8D86"],
+    "memory":          ["LiBrain",        "#D6409F"],
+    "videos":          ["LiFilm",         "#F76B15"],
+    "README.md":       ["LiInfo",         "#0090FF"],
+    "CHANGELOG.md":    ["LiHistory",      "#30A46C"],
+    "AGENTS.md":       ["LiBot",          "#12A594"],
+    "CONTRIBUTING.md": ["LiUsers",        "#8D8D86"]
+  },
+  "ocultar": ["plugins", "scripts", "site", "out", "animations", "audio", "design", "thumbnail",
+              ".hyperframes", "node_modules", "LICENSE", "justfile"],
+  "excluir_busqueda": ["plugins/", "site/", "scripts/", "node_modules/",
+                       "/(^|\\/)(out|animations|audio|design|thumbnail|montage[^\\/]*|\\.hyperframes)\\//"]
+}

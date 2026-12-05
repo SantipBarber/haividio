@@ -1,0 +1,108 @@
+{
+  "hideStrictPathFilters": true,
+  "pinFilters": {
+    "active": true,
+    "tags": [],
+    "frontMatter": [],
+    "paths": [
+      {
+        "name": "Vault primero",
+        "active": true,
+        "type": "DIRECTORIES",
+        "pattern": "vault",
+        "patternType": "STRICT"
+      }
+    ]
+  },
+  "hideFilters": {
+    "active": true,
+    "tags": [],
+    "frontMatter": [],
+    "paths": [
+      {
+        "name": "Ocultar plugins",
+        "active": true,
+        "type": "FILES_AND_DIRECTORIES",
+        "pattern": "plugins",
+        "patternType": "STRICT"
+      },
+      {
+        "name": "Ocultar scripts",
+        "active": true,
+        "type": "FILES_AND_DIRECTORIES",
+        "pattern": "scripts",
+        "patternType": "STRICT"
+      },
+      {
+        "name": "Ocultar site",
+        "active": true,
+        "type": "FILES_AND_DIRECTORIES",
+        "pattern": "site",
+        "patternType": "STRICT"
+      },
+      {
+        "name": "Ocultar out",
+        "active": true,
+        "type": "FILES_AND_DIRECTORIES",
+        "pattern": "out",
+        "patternType": "STRICT"
+      },
+      {
+        "name": "Ocultar animations",
+        "active": true,
+        "type": "FILES_AND_DIRECTORIES",
+        "pattern": "animations",
+        "patternType": "STRICT"
+      },
+      {
+        "name": "Ocultar audio",
+        "active": true,
+        "type": "FILES_AND_DIRECTORIES",
+        "pattern": "audio",
+        "patternType": "STRICT"
+      },
+      {
+        "name": "Ocultar design",
+        "active": true,
+        "type": "FILES_AND_DIRECTORIES",
+        "pattern": "design",
+        "patternType": "STRICT"
+      },
+      {
+        "name": "Ocultar thumbnail",
+        "active": true,
+        "type": "FILES_AND_DIRECTORIES",
+        "pattern": "thumbnail",
+        "patternType": "STRICT"
+      },
+      {
+        "name": "Ocultar .hyperframes",
+        "active": true,
+        "type": "FILES_AND_DIRECTORIES",
+        "pattern": ".hyperframes",
+        "patternType": "STRICT"
+      },
+      {
+        "name": "Ocultar node_modules",
+        "active": true,
+        "type": "FILES_AND_DIRECTORIES",
+        "pattern": "node_modules",
+        "patternType": "STRICT"
+      },
+      {
+        "name": "Ocultar LICENSE",
+        "active": true,
+        "type": "FILES_AND_DIRECTORIES",
+        "pattern": "LICENSE",
+        "patternType": "STRICT"
+      },
+      {
+        "name": "Ocultar justfile",
+        "active": true,
+        "type": "FILES_AND_DIRECTORIES",
+        "pattern": "justfile",
+        "patternType": "STRICT"
+      }
+    ]
+  }
+}

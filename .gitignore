@@ -46,3 +46,11 @@ videos/*/audio/takes*/
 *.bak.words.json
 *.pre-*.words.json
 *.v[0-9]*.words.json
+
+# Obsidian: estado local de la ventana y código de los plugins
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/plugins/*/main.js
+.obsidian/plugins/*/styles.css
+.obsidian/plugins/*/manifest.json
+.obsidian/plugins/*/data.json.bak

@@ -8,6 +8,10 @@ Every merged PR adds a line here. The detail of each test is in [docs/testing.en
 
 ## Unreleased
 
+### Added
+
+- `vault/`: the project's second brain in Obsidian (in Spanish: product, architecture, components, milestones, features, decisions, quality, pending work, research, way of working, gaps and roadmap), with the vault settings in `.obsidian/` so the whole repo opens as a vault.
+
 ### Pending
 
 0.3.0 tests still to do (checkboxes in `docs/testing.md`):
