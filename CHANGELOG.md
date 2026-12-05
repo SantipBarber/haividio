@@ -8,6 +8,10 @@ Cada PR fusionado añade aquí una línea. El detalle de cada prueba está en [d
 
 ## Sin publicar
 
+### Añadido
+
+- `vault/`: segundo cerebro del proyecto en Obsidian (producto, arquitectura, componentes, hitos, funcionalidades, decisiones, calidad, pendientes, investigación, forma de trabajo, brechas y hoja de ruta), con la configuración de la bóveda en `.obsidian/` para abrir el repo entero.
+
 ### Pendiente
 
 Pruebas de la 0.3.0 que faltan (casillas en `docs/testing.md`):

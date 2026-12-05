@@ -1,0 +1,16 @@
+{
+  "useMarkdownLinks": false,
+  "newLinkFormat": "shortest",
+  "alwaysUpdateLinks": true,
+  "newFileLocation": "folder",
+  "newFileFolderPath": "vault",
+  "attachmentFolderPath": "vault/_adjuntos",
+  "showUnsupportedFiles": false,
+  "userIgnoreFilters": [
+    "plugins/",
+    "site/",
+    "scripts/",
+    "node_modules/",
+    "/(^|\\/)(out|animations|audio|design|thumbnail|montage[^\\/]*|\\.hyperframes)\\//"
+  ]
+}
