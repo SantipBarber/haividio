@@ -3,7 +3,7 @@ type: pendiente
 status: vigente
 tags: [backlog]
 summary: Pendientes abiertos de memory/backlog.md y del changelog, agrupados y priorizados.
-updated: 2026-12-05
+updated: 2026-12-19
 ---
 
 # Backlog
@@ -15,6 +15,8 @@ La fuente sigue siendo `memory/backlog.md` y «Sin publicar → Pendiente» de `
 ## Plugin: siguiente tirada (cola del 2026-11-11)
 - 🟠 **Shorts verticales:** composición vertical en HyperFrames; para vídeo hablado, recorte con MediaPipe.
 - 🟠 **Voz local para borradores** (Kokoro-82M, VoxCPM2 o Qwen3-TTS) para cuadrar tiempos sin gastar créditos; revisar licencia de las voces. Ver [[Voz alternativa a ElevenLabs]].
+- 🟡 **Shorts con Pillow + ffmpeg** (idea del 2026-12-08): fotogramas dibujados en Python y unidos con ffmpeg, sin Node ni navegador; compararlo con HyperFrames en un short de plantilla fija, junto con MoviePy.
+- 🟡 **Herramientas de awesome-video-production** (revisada el 2026-12-08): probar rembg, Videowright y Excalidraw Claymate con material real. Manim ya se probó en un short vertical: gana a HyperFrames en curvas y gráficas y renderiza rápido, pero pide la fuente en TTF y se monta como `<video>` aparte.
 - 🟡 Versión en inglés de un vídeo.
 - 🟡 Retención de YouTube por escena (exige reautorizar OAuth con `yt-analytics.readonly`).
 - 🟡 Render por escena con manifiesto; música libre; transcripción local con whisper.cpp.

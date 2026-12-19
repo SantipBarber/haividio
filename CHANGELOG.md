@@ -14,6 +14,8 @@ Cada PR fusionado añade aquí una línea. El detalle de cada prueba está en [d
 
 ### Pendiente
 
+- [ ] Ideas nuevas en `memory/backlog.md`: voz alternativa a ElevenLabs (Qwen3-TTS local frente a Qwen-Audio-3.1-TTS-Flash), shorts con Pillow + ffmpeg, y herramientas de awesome-video-production (Manim ya probado en un short vertical).
+
 Pruebas de la 0.3.0 que faltan (casillas en `docs/testing.md`):
 
 - [ ] Ver el SRT generado por `make_captions.py` sobre el vídeo.
