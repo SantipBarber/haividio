@@ -4,7 +4,7 @@ status: pendiente
 fecha: 2026-11-27
 tags: [voz, tts, qwen]
 summary: Prueba propuesta (sin empezar) entre Qwen3-TTS local con el párrafo entero y Qwen-Audio-3.1-TTS-Flash en la nube, frente a ElevenLabs.
-updated: 2026-12-05
+updated: 2026-12-19
 ---
 
 # Voz alternativa a ElevenLabs
@@ -22,4 +22,4 @@ Volver a [[Investigación]] · Decisión vigente: [[ElevenLabs como voz principa
 **Estado.** Sin empezar; la decisión de por dónde empezar está en [[Decisiones pendientes]].
 
 ## Fuentes
-- `memory/backlog.md` («Voz alternativa a ElevenLabs (27-11, sin empezar)»; cambio local sin commitear a 2026-12-05), `memory/learnings.md` (2026-11-01 [voz])
+- `memory/backlog.md` («Voz alternativa a ElevenLabs (27-11, sin empezar)»), `memory/learnings.md` (2026-11-01 [voz])
